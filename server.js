@@ -72,7 +72,7 @@ app.use('/login', loginroute);
 
 
 app.listen(PORT, () =>
-  console.log(`Example app listening at http://localhost:${PORT}`)
+  console.log(`listening`)
 );
 
 export default app;
